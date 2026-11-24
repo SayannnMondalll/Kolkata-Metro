@@ -7,7 +7,7 @@
         "Yellow": ["Noapara", "Dum Dum Cantonment", "Jessore Road", "Jai Hind"]
     };
 
-    const fareMatrices = {
+    const fareMatrices = { 
         "Blue": [
             [0, 5, 10, 15, 15, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 25, 25, 25, 25, 25, 25, 25, 25, 25],
             [5, 0, 10, 10, 15, 15, 15, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 25, 25, 25, 25, 25, 25, 25],
