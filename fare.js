@@ -5,7 +5,7 @@ const metroLines = [
         color: "#00a8ff", 
         stations: [
             { code: "KDSW", name: "Dakshineswar", elevated: true }, 
-            { code: "KBAR", name: "Baranagar", elevated: true }, 
+            { code: "KBAR", name: "Baranagar", elevated: true },
             { code: "KNAP", name: "Noapara", elevated: true },  
             { code: "KDMI", name: "Dum Dum", elevated: true }, 
             { code: "KBEL", name: "Belgachia" }, 
